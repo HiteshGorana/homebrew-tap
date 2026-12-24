@@ -1,6 +1,6 @@
 cask "orbit" do
-  version "0.1.24"
-  sha256 "f6342a386e7744a3b111badc67bbc52a1e4f3af117f0224cd5fb0a5748dd005b"
+  version "0.1.25"
+  sha256 "c9d90e7ba72cb37bc096ad78ec1176d6feb0cf5402364d81117672bd07f90176"
 
   url "https://github.com/HiteshGorana/Orbit/releases/download/v#{version}/Orbit.zip"
   name "Orbit"
